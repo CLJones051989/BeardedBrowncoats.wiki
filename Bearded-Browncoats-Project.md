@@ -1,0 +1,1 @@
+Welcome to the BeardedBrowncoats wiki! This is an experimental project designed to further my education in mobile web application development. It contains several modules that show progression in the website's development over the course of the class. I hope you enjoy seeing the improvements made!
